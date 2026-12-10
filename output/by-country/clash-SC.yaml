@@ -16,18 +16,8 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: unlodduva.mvp-rk.site
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3ba290ff-83c2-47f4-8332-6de45626598b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: unlodduva.mvp-rk.site
-  skip-cert-verify: false
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   server: 45.145.56.45
   port: 443
   udp: true
@@ -40,19 +30,32 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
+  server: 132.243.223.7
+  port: 443
+  udp: true
+  type: trojan
+  password: RYu8qCUwDP80Ts6d36977u6o0ea1qb0U
+  sni: fl.global-cdn.org
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ajv
 - name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  server: 199.19.77.70
+  server: ec5a2bg.es2.hopnode.icu
   port: 443
   udp: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: firefox
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  servername: ec5a2bg.es2.hopnode.icu
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
 proxy-groups:
 - name: PROXIES
   type: select
