@@ -5,19 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: leviko-fi6572.shopingggg.ir
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  server: 95.216.27.15
+  port: 2054
+  udp: true
+  type: vless
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  tls: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 193.42.127.33
   port: 443
   udp: true
   type: vless
-  uuid: fab71197-5598-4a76-bbae-2fa987aee399
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  servername: fi.nepulsed.org
+    public-key: hz7u6R_75Gk7lB3O5Nmg51h6AdJWDv8ddHiiyJaqhAY
+    short-id: b96826d35d569313
+  servername: help.leadsyn.space
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
   server: 77.83.247.149
   port: 443
   udp: true
@@ -30,6 +49,18 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
+  server: 178.17.53.51
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e433db5f-8e1f-4dcd-b2a1-9d81997de5ee
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: f25sygANXTpzdc9YPCwkggwSmm3piA3BluSeHdfG-hg
+  servername: www.nokia.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +68,9 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +78,8 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 rules:
 - MATCH,PROXIES
